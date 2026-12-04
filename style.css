@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color: #8CC0EB;
+    padding: 20px;
+}
+
+.nav_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.logo a {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #00bcd4;
+}
+
+.section {
+    min-height: 80vh;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+}
+
+.section_container {
+    max-width: 1100px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.content {
+    flex: 1;
+}
+
+.subtitle {
+    color: #00a6b7;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.title span {
+    color: #00a6b7;
+}
+
+.description {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.action_btns button {
+    padding: 12px 25px;
+    background-color: #00a6b7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.action_btns button:hover {
+    background-color: #007c89;
+}
+
+.description ul {
+    margin-left: 25px;
+}
+
+footer {
+    background-color: #8CC0EB;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .nav_content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .section_container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .title {
+        font-size: 30px;
+    }
+
+    .image img {
+        width: 220px;
+        height: 220px;
+    }
+}
